@@ -1,0 +1,458 @@
+{
+  "bio": "All things PC and tech. Hidden settings, honest reviews and the kit I actually rate.",
+  "tabs": [
+    "Screens & XR",
+    "Laptops & mobile",
+    "PC build",
+    "Desk & creator",
+    "Other"
+  ],
+  "deals": [
+    {
+      "tab": "Desk & creator",
+      "icon": "chair",
+      "img": "kit/autofull.webp",
+      "label": "Ergonomic gaming chair",
+      "name": "AutoFull M6 Ultra 2.0",
+      "code": "CTRLA5OFF",
+      "shops": [
+        {
+          "label": "AutoFull",
+          "href": "https://www.autofull.com/a/omnitrack/1848957a"
+        },
+        {
+          "label": "Amazon",
+          "href": "https://goautofull.com/4gmDUEP"
+        }
+      ]
+    },
+    {
+      "featured": true,
+      "tab": "Screens & XR",
+      "icon": "glasses",
+      "img": "kit/viture.webp",
+      "label": "AR/XR smart glasses",
+      "name": "VITURE Beast",
+      "note": "A 174-inch-style screen you wear. The ones from Miami.",
+      "href": "https://viture.us/ctrlaltalex"
+    },
+    {
+      "tab": "Laptops & mobile",
+      "icon": "laptop",
+      "label": "AMD gaming laptops",
+      "name": "GIGABYTE A16 and more at Currys",
+      "href": "https://www.currys.co.uk/products/gigabyte-a16-16-gaming-laptop-amd-ryzen-7-rtx-5060-1-tb-ssd-10286721.html?searchTerm=668142&utm_campaign=AMD+EMEA+-+Black+Friday&utm_medium=bitly&utm_source=CtrlAlexAlt"
+    },
+    {
+      "tab": "Laptops & mobile",
+      "icon": "laptop",
+      "img": "kit/msi-prestige.webp",
+      "label": "2-in-1 creator laptop",
+      "name": "MSI Prestige N16 Flip AI+",
+      "href": "https://msi.gm/Prestige-N16-Flip-AI-Plus-CtrlAltAlex"
+    },
+    {
+      "tab": "Screens & XR",
+      "icon": "glasses",
+      "img": "kit/rayneo-io.webp",
+      "label": "AI glasses with a hidden display",
+      "name": "RayNeo iO",
+      "shops": [
+        {
+          "label": "RayNeo",
+          "href": "https://dada.link/XRpaUv"
+        },
+        {
+          "label": "Amazon",
+          "href": "https://dada.link/NHvwa4"
+        }
+      ]
+    },
+    {
+      "tab": "Laptops & mobile",
+      "icon": "phone",
+      "img": "kit/oppo-find-x10.webp",
+      "label": "Phone",
+      "name": "OPPO Find X10 Pro Max",
+      "href": "https://www.oppo.com/uk/product/oppo-find-x10-pro-max.P.P1100525"
+    },
+    {
+      "tab": "Other",
+      "icon": "speaker",
+      "label": "Amazon’s new assistant",
+      "name": "Alexa+",
+      "href": "https://geni.us/amzalexaplusalex26"
+    },
+    {
+      "tab": "Screens & XR",
+      "icon": "glasses",
+      "img": "kit/rayneo-gtmax.webp",
+      "label": "AR gaming glasses",
+      "name": "RayNeo GT Max",
+      "shops": [
+        {
+          "label": "RayNeo",
+          "href": "https://dada.link/xWH9Jn"
+        },
+        {
+          "label": "Amazon",
+          "href": "https://dada.link/WVt6Nf"
+        }
+      ]
+    },
+    {
+      "tab": "PC build",
+      "icon": "cooler",
+      "img": "kit/corsair-nautilus.webp",
+      "label": "360mm AIO cooler",
+      "name": "CORSAIR NAUTILUS II 360 RS ARGB",
+      "href": "https://www.corsair.com/uk/en/p/cpu-coolers/cw-9061049-ww/nautilus-ii-360-rs-argb-liquid-cpu-cooler-ww-9061049-ww"
+    },
+    {
+      "tab": "Screens & XR",
+      "icon": "projector",
+      "img": "kit/xgimi-horizon.webp",
+      "label": "4K triple-laser projector",
+      "name": "XGIMI HORIZON 30 Pro",
+      "shops": [
+        {
+          "label": "XGIMI",
+          "href": "https://xgimi.technology/4iDwvkO",
+          "region": "uk"
+        },
+        {
+          "label": "Amazon",
+          "href": "https://www.amazon.co.uk/dp/B0HJGC6KRD?maas=maas_adg_66B85ADA0308A87443B36544047028F0_afap_abs&ref_=aa_maas&tag=maas&th=1",
+          "region": "uk"
+        },
+        {
+          "label": "XGIMI",
+          "href": "https://xgimi.technology/4kJv8np",
+          "region": "us"
+        }
+      ]
+    },
+    {
+      "tab": "Desk & creator",
+      "icon": "webcam",
+      "img": "kit/obsbot-tiny3.webp",
+      "label": "4K AI webcam",
+      "name": "OBSBOT Tiny 3",
+      "href": "https://www.obsbot.com/store/products/tiny-3-series?rfsn=9403868.58555e&utm_source=refersion&utm_medium=affiliate&utm_campaign=9403868.58555e"
+    },
+    {
+      "tab": "Desk & creator",
+      "icon": "mouse",
+      "label": "8K wireless mouse",
+      "name": "MSI Versa 300 Wireless",
+      "href": "https://msi.gm/CtrlAlt8K"
+    },
+    {
+      "tab": "Screens & XR",
+      "icon": "tv",
+      "label": "85\" RGB MiniLED TV",
+      "name": "Hisense 85ER8 RGB MiniLED",
+      "shops": [
+        {
+          "label": "Amazon",
+          "href": "https://www.amazon.co.uk/dp/B0H1HPRBYN?maas=maas_adg_7720BA878948D85CAACA17A1D6EEC565_afap_abs&ref_=aa_maas&tag=maas"
+        }
+      ]
+    },
+    {
+      "tab": "Other",
+      "icon": "car",
+      "img": "kit/ooono.webp",
+      "label": "Traffic assistant, 10% off",
+      "name": "OOONO CO-DRIVER NO3",
+      "href": "https://ooono.com/en-uk/pages/cd3"
+    },
+    {
+      "tab": "Desk & creator",
+      "icon": "phone",
+      "label": "iPhone 18 rigs and accessories",
+      "name": "SmallRig for iPhone 18",
+      "shops": [
+        {
+          "label": "Amazon",
+          "href": "https://geni.us/90uvsYC"
+        }
+      ]
+    },
+    {
+      "tab": "Desk & creator",
+      "icon": "mic",
+      "img": "kit/smallrig-s70c1.webp",
+      "label": "Wireless microphone",
+      "name": "SmallRig S70-C1",
+      "href": "https://www.smallrig.com/uk/s70-c1-wireless-microphone.html?skuId=2084900437628329985"
+    },
+    {
+      "tab": "Desk & creator",
+      "icon": "headset",
+      "img": "kit/wavell-5.webp",
+      "label": "Headphones",
+      "name": "Wavell 5 Signature",
+      "href": "https://wavellaudio.com/products/wavell-5-signature"
+    },
+    {
+      "tab": "PC build",
+      "icon": "cooler",
+      "img": "kit/corsair-titan.webp",
+      "label": "360mm AIO with LCD",
+      "name": "CORSAIR iCUE LINK TITAN II 360 RX LCD",
+      "href": "https://www.corsair.com/uk/en/p/cpu-coolers/cw-9061045-ww/icue-link-titan-ii-360-rx-lcd-aio-liquid-cpu-cooler-cw-9061045-ww"
+    },
+    {
+      "tab": "Screens & XR",
+      "icon": "touch",
+      "label": "14.5\" touchscreen for your desk",
+      "name": "CORSAIR XENEON EDGE",
+      "href": "https://www.corsair.com/uk/en/p/monitors/cc-9011306-ww/xeneon-edge-14-5-lcd-touchscreen-cc-9011306-ww"
+    },
+    {
+      "tab": "PC build",
+      "icon": "case",
+      "img": "kit/corsair-warthog.webp",
+      "label": "Mid-tower case, Olive Drab",
+      "name": "CORSAIR WARTHOG Airflow",
+      "href": "https://www.corsair.com/uk/en/p/pc-cases/CC-9011350-WW/warthog-airflowmid-tower-pc-case-olive-drab-cc-9011350-ww"
+    },
+    {
+      "tab": "Screens & XR",
+      "icon": "display",
+      "label": "OLED gaming monitor",
+      "name": "GIGABYTE MO27Q2",
+      "href": "https://www.gigabyte.com/Monitor/MO27Q2"
+    },
+    {
+      "tab": "PC build",
+      "icon": "case",
+      "img": "kit/montech-hs02.webp",
+      "label": "The full build",
+      "name": "MONTECH HS02 PRO build",
+      "href": "https://linktw.in/cexMPc"
+    }
+  ],
+  "amazonTag": {
+    "uk": "",
+    "de": "",
+    "us": ""
+  },
+  "setup": [
+    {
+      "tab": "PC",
+      "items": [
+        {
+          "label": "Graphics card",
+          "name": "NVIDIA GeForce RTX 5090",
+          "amazon": "RTX 5090",
+          "icon": "gpu"
+        },
+        {
+          "label": "Processor",
+          "name": "AMD Ryzen 9 9950X3D",
+          "amazon": "Ryzen 9 9950X3D",
+          "icon": "cpu"
+        },
+        {
+          "label": "Memory",
+          "name": "32GB DDR5",
+          "icon": "ram"
+        }
+      ]
+    },
+    {
+      "tab": "Desk",
+      "items": [
+        {
+          "label": "Touchscreen",
+          "name": "CORSAIR XENEON EDGE",
+          "href": "https://www.corsair.com/uk/en/p/monitors/cc-9011306-ww/xeneon-edge-14-5-lcd-touchscreen-cc-9011306-ww",
+          "icon": "touch"
+        },
+        {
+          "label": "Mouse",
+          "name": "Glorious Model I 2 Wireless",
+          "amazon": "Glorious Model I 2 Wireless",
+          "icon": "mouse"
+        }
+      ]
+    },
+    {
+      "tab": "Filming",
+      "items": [
+        {
+          "label": "Camera",
+          "name": "Sony ZV-E1",
+          "amazon": "Sony ZV-E1",
+          "icon": "camera"
+        }
+      ]
+    },
+    {
+      "tab": "Lounge",
+      "items": [
+        {
+          "label": "TV",
+          "name": "Sony BRAVIA XR A95K 65\"",
+          "amazon": "Sony Bravia A95K",
+          "icon": "tv"
+        },
+        {
+          "label": "Lighting",
+          "name": "Philips Hue Play HDMI Sync Box",
+          "amazon": "Philips Hue Play HDMI Sync Box",
+          "icon": "light"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "title": "Can my PC run it?",
+      "note": "Check 151 games against your exact PC",
+      "href": "/can-i-run-it/",
+      "icon": "gauge"
+    },
+    {
+      "title": "Build a PC for it",
+      "note": "Budget, mid and high-end builds for any game",
+      "href": "/can-i-run-it/build/",
+      "icon": "wrench"
+    },
+    {
+      "title": "CtrlAltDiscord",
+      "note": "PC help, setups and new videos first",
+      "href": "https://discord.gg/Ws56FMCM7y",
+      "icon": "discord"
+    },
+    {
+      "title": "Buy me a beer",
+      "note": "If a tip saved you a few quid",
+      "href": "https://buymeacoffee.com/ctrlaltalex",
+      "icon": "beer"
+    }
+  ],
+  "work": [
+    {
+      "title": "Can we build a PC that beats the PS5 Pro?",
+      "platform": "Instagram",
+      "cover": "ig-ps5pro",
+      "video": "clips/ig-ps5pro.mp4",
+      "href": "https://www.instagram.com/reel/DAJLg2SofHy/",
+      "views": "6.4M views"
+    },
+    {
+      "title": "The most powerful gaming tablet in the world",
+      "platform": "TikTok",
+      "cover": "tt-gaming-tablet",
+      "video": "clips/tt-gaming-tablet.mp4",
+      "href": "https://www.tiktok.com/@ctrlaltalex/video/7656836538973818135"
+    },
+    {
+      "title": "I switched from Windows to Linux",
+      "platform": "TikTok",
+      "cover": "tt-linux",
+      "video": "clips/tt-linux.mp4",
+      "href": "https://www.tiktok.com/@ctrlaltalex/video/7668656031911644438"
+    },
+    {
+      "title": "The setting hiding inside MSI Afterburner",
+      "platform": "Instagram",
+      "cover": "ig-afterburner",
+      "video": "clips/ig-afterburner.mp4",
+      "href": "https://www.instagram.com/reel/DdRNSySsQV3/"
+    },
+    {
+      "title": "The Steam Machine is more than you think",
+      "platform": "TikTok",
+      "cover": "tt-steam-machine",
+      "video": "clips/tt-steam-machine.mp4",
+      "href": "https://www.tiktok.com/@ctrlaltalex/video/7675701183499046166"
+    },
+    {
+      "title": "De-bloat Windows in one command",
+      "platform": "Instagram",
+      "cover": "ig-debloat",
+      "video": "clips/ig-debloat.mp4",
+      "href": "https://www.instagram.com/reel/DbAy-HnMo5C/"
+    },
+    {
+      "title": "0–60 in under two seconds",
+      "platform": "Instagram",
+      "cover": "ig-byd",
+      "video": "clips/ig-byd.mp4",
+      "href": "https://www.instagram.com/reel/DaqhPYZxM0F/"
+    },
+    {
+      "title": "Turn on your PC using your phone",
+      "platform": "Instagram",
+      "cover": "ig-wakeonlan",
+      "video": "clips/ig-wakeonlan.mp4",
+      "href": "https://www.instagram.com/reel/DWlm1A6jCKQ/"
+    }
+  ],
+  "brands": [
+    {
+      "name": "NVIDIA",
+      "logo": "logos/nvidia.svg",
+      "size": 1.2
+    },
+    {
+      "name": "AMD",
+      "logo": "logos/amd.svg"
+    },
+    {
+      "name": "Samsung",
+      "logo": "logos/samsung.svg"
+    },
+    {
+      "name": "ASUS",
+      "logo": "logos/asus.svg"
+    },
+    {
+      "name": "MSI",
+      "logo": "logos/msi.svg"
+    },
+    {
+      "name": "CORSAIR",
+      "logo": "logos/corsair.svg",
+      "size": 1.3
+    },
+    {
+      "name": "Crucial",
+      "logo": "logos/crucial.png"
+    },
+    {
+      "name": "Hisense",
+      "logo": "logos/hisense.svg"
+    },
+    {
+      "name": "VITURE",
+      "logo": "logos/viture.svg"
+    },
+    {
+      "name": "OBSBOT",
+      "logo": "logos/obsbot.svg"
+    },
+    {
+      "name": "OOONO",
+      "logo": "logos/ooono.svg"
+    },
+    {
+      "name": "LiberNovo",
+      "logo": "logos/libernovo.png"
+    }
+  ],
+  "socials": {
+    "tiktok": "https://www.tiktok.com/@ctrlaltalex",
+    "instagram": "https://www.instagram.com/ctrlaltalex",
+    "youtube": "https://www.youtube.com/@CtrlAltAlex",
+    "x": "https://twitter.com/controlaltalex",
+    "twitch": "https://www.twitch.tv/controlaltalex",
+    "linkedin": "https://www.linkedin.com/in/ctrlaltalex"
+  },
+  "email": "ctrlaltalex@juntosagency.com",
+  "mediaKit": "https://beacons.ai/ctrlaltalex/mediakit"
+}
