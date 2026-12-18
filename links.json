@@ -24,16 +24,15 @@
           "label": "Amazon",
           "href": "https://goautofull.com/4gmDUEP"
         }
-      ]
+      ],
+      "featured": true
     },
     {
-      "featured": true,
       "tab": "Screens & XR",
       "icon": "glasses",
       "img": "kit/viture.webp",
       "label": "AR/XR smart glasses",
       "name": "VITURE Beast",
-      "note": "A 174-inch-style screen you wear. The ones from Miami.",
       "href": "https://viture.us/ctrlaltalex"
     },
     {
@@ -234,11 +233,7 @@
       "href": "https://linktw.in/cexMPc"
     }
   ],
-  "amazonTag": {
-    "uk": "",
-    "de": "",
-    "us": ""
-  },
+  "amazonTag": {},
   "setup": [
     {
       "tab": "PC",
