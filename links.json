@@ -94,7 +94,8 @@
       "icon": "speaker",
       "label": "Amazon’s new assistant",
       "name": "Alexa+",
-      "href": "https://geni.us/amzalexaplusalex26"
+      "href": "https://geni.us/amzalexaplusalex26",
+      "img": "https://cdn.jsdelivr.net/gh/ControlAltAlex/ctrlaltalex-links@e6ce12584449c8f0203587502b7b0c0e5c0f3fe2/media/alexa-plus.webp"
     },
     {
       "tab": "Screens & XR",
@@ -158,7 +159,8 @@
       "icon": "mouse",
       "label": "8K wireless mouse",
       "name": "MSI Versa 300 Wireless",
-      "href": "https://msi.gm/CtrlAlt8K"
+      "href": "https://msi.gm/CtrlAlt8K",
+      "img": "https://cdn.jsdelivr.net/gh/ControlAltAlex/ctrlaltalex-links@e6ce12584449c8f0203587502b7b0c0e5c0f3fe2/media/msi-versa-300.webp"
     },
     {
       "tab": "Screens & XR",
@@ -170,7 +172,8 @@
           "label": "Amazon",
           "href": "https://www.amazon.co.uk/dp/B0H1HPRBYN?maas=maas_adg_7720BA878948D85CAACA17A1D6EEC565_afap_abs&ref_=aa_maas&tag=maas"
         }
-      ]
+      ],
+      "img": "https://cdn.jsdelivr.net/gh/ControlAltAlex/ctrlaltalex-links@e6ce12584449c8f0203587502b7b0c0e5c0f3fe2/media/hisense-85er8.webp"
     },
     {
       "tab": "Other",
@@ -190,7 +193,8 @@
           "label": "Amazon",
           "href": "https://geni.us/90uvsYC"
         }
-      ]
+      ],
+      "img": "https://cdn.jsdelivr.net/gh/ControlAltAlex/ctrlaltalex-links@e6ce12584449c8f0203587502b7b0c0e5c0f3fe2/media/smallrig-iphone-18.webp"
     },
     {
       "tab": "Desk & creator",
