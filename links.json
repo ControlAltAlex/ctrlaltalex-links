@@ -10,6 +10,21 @@
   "deals": [
     {
       "tab": "Desk & creator",
+      "icon": "gift",
+      "label": "Entry level Direct Drive Sim Rig!",
+      "name": "Revosim RS Lite Bundle - NACON",
+      "href": "https://link.bagarre.gg/CtrlAltAlex",
+      "img": "https://cdn.jsdelivr.net/gh/ControlAltAlex/ctrlaltalex-links@a24422d2bf69d678c987477c8710d0bf3228eb94/media/deal-mxxt0h1u.webp",
+      "featured": true
+    },
+    {
+      "tab": "PC build",
+      "icon": "gift",
+      "name": "Get AMD Radeon RX Graphics Cards here!",
+      "href": "https://bit.ly/4AMdqEY"
+    },
+    {
+      "tab": "Desk & creator",
       "icon": "chair",
       "img": "kit/autofull.webp",
       "label": "Ergonomic gaming chair",
@@ -208,7 +223,8 @@
       "icon": "touch",
       "label": "14.5\" touchscreen for your desk",
       "name": "CORSAIR XENEON EDGE",
-      "href": "https://www.corsair.com/uk/en/p/monitors/cc-9011306-ww/xeneon-edge-14-5-lcd-touchscreen-cc-9011306-ww"
+      "href": "https://www.corsair.com/uk/en/p/monitors/cc-9011306-ww/xeneon-edge-14-5-lcd-touchscreen-cc-9011306-ww",
+      "img": "https://cdn.jsdelivr.net/gh/ControlAltAlex/ctrlaltalex-links@73b25445647f4f6d047f0ef11b1af42ca86d79b1/media/corsair-xeneon-edge-mxxszjwl.webp"
     },
     {
       "tab": "PC build",
